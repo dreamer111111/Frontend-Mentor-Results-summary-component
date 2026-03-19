@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./assets/images/favicon-32x32.png"
+    />
+
+    <title>Frontend Mentor | Results summary component</title>
+  </head>
+  <body>
+    <main class="results-container">
+      <section class="result-panel" aria-labelledby="result-heading">
+        <h1 id="result-heading" class="section-title">Your Result</h1>
+        <div class="score-circle" aria-label="Score: 76 out of 100">
+          <span class="score-big" aria-hidden="true">76</span>
+          <span class="score-out-of" aria-hidden="true">of 100</span>
+        </div>
+        <div class="result-text">
+          <h2 class="result-status">Great</h2>
+          <p class="result-description">
+            You scored higher than 65% of the people who have taken these tests.
+          </p>
+        </div>
+      </section>
+
+      <section class="summary-panel" aria-labelledby="summary-heading">
+        <h2 id="summary-heading" class="summary-title">Summary</h2>
+
+        <ul class="summary-list">
+          <li class="summary-item reaction">
+            <div class="category-group">
+              <img src="./assets/images/icon-reaction.svg" />
+              <span class="category-name">Reaction</span>
+            </div>
+
+            <p><span class="bold">82</span> / 100</p>
+          </li>
+
+          <li class="summary-item memory">
+            <div class="category-group">
+              <img src="./assets/images/icon-memory.svg" />
+              <span class="category-name">Memory</span>
+            </div>
+
+            <p><span class="bold">92</span> / 100</p>
+          </li>
+
+          <li class="summary-item verbal">
+            <div class="category-group">
+              <img src="./assets/images/icon-verbal.svg" />
+              <span class="category-name">Verbal</span>
+            </div>
+
+            <p><span class="bold">61</span> / 100</p>
+          </li>
+
+          <li class="summary-item visual">
+            <div class="category-group">
+              <img src="./assets/images/icon-visual.svg" />
+              <span class="category-name">Visual</span>
+            </div>
+
+            <p><span class="bold">73</span> / 100</p>
+          </li>
+        </ul>
+
+        <button type="button" class="btn-continue">Continue</button>
+      </section>
+    </main>
+  </body>
+</html>
